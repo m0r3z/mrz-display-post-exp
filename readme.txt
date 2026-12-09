@@ -2,9 +2,9 @@
 Contributors: m0r3z
 Tags: acf, custom post type, taxonomy, slider, grid
 Requires at least: 6.3
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.4.1
+Stable tag: 1.4.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -47,6 +47,9 @@ Development happens publicly on GitHub: https://github.com/m0r3z/mrz-display-pos
 4. Copy the generated shortcode and paste it into any page or post.
 
 == Changelog ==
+
+= 1.4.2 =
+* Tested up to WordPress 7.2. No code change.
 
 = 1.4.1 =
 * Fix: the grid no longer overflows horizontally on small screens when its minimum column width is wider than the screen.
